@@ -1,0 +1,95 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    font-family: "Inter", sans-serif;
+    font-weight: 400px;
+    background-color: #f3f8fb;
+}
+.main-1{
+   display: flex;
+   justify-content: space-between;
+   background-color: #f3f8fb;
+   height: 12vh;
+
+}
+.logo img{
+  max-height: 12vh;
+  width: auto;
+  object-fit: contain; /* keeps it clean */
+padding-left: 80px;
+cursor: pointer;
+}
+.menu{
+    background-color: #f3f8fb;
+    font-family: "Inter", sans-serif;
+    padding-left: 15px;
+    height: 12vh;
+    padding-right: 300px;
+    padding-top: 25px;
+    display: flex;
+    justify-content: center;
+}
+.menu ul{
+    display: flex;
+    gap: 40px;
+}
+.menu ul li{
+    list-style: none;
+    display: inline-block;
+}
+ul li a{
+    color: #525252;
+    font-weight: bold;
+    cursor: pointer;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    
+}
+.navbar{
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  padding-right: 50px;
+  font-size: 23px; 
+}
+.ri-search-line{
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.ri-search-line:hover {
+    color: #525252;   
+    transform: scale(1.2); 
+}
+.ri-shopping-cart-line{
+        cursor: pointer;
+    transition: all 0.3s ease;
+}
+.ri-menu-line{
+            cursor: pointer;
+    transition: all 0.3s ease;
+}
+.ri-shopping-cart-line:hover {
+    color: #525252;   
+    transform: scale(1.2); 
+}
+.ri-menu-line:hover{
+        color: #525252;   
+    transform: scale(1.2);
+}
+.menu ul li a:hover{
+        color: black; 
+    border-bottom: 5px solid black; 
+}
+.copyright{
+    height: 10vh;
+    width: auto;
+    background-color: black;
+    color: gray;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
